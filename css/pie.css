@@ -1,0 +1,10 @@
+.footer{background:#fff;border-top:1px solid var(--g200);color:var(--g600);padding:2rem 1rem;font-size:14px}
+.footer-container{display:flex;flex-direction:row;justify-content:space-between;flex-wrap:wrap;max-width:1200px;margin:auto;gap:2rem}
+.footer-brand{flex:1;min-width:200px}
+.footer-brand p{line-height:1.5}
+.footer-brand strong{font-family:"Atkinson Hyperlegible",Inter,system-ui,sans-serif;font-size:20px;color:var(--blue)}
+.footer-logo{width:48px;height:auto;margin-bottom:.5rem}
+.footer-links{flex:1;min-width:200px}
+.footer-links a{display:block;color:var(--g700);text-decoration:none;margin:.3rem 0}
+.footer-links a:hover{color:var(--blue)}
+.footer-copy{flex:1;min-width:200px;color:var(--g500)}

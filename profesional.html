@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profesional · Voz Propia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/pie.css">
+  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+</head>
+<body data-role="pro">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="appbar">
+  <div class="in">
+    <a class="logo" href="#/pro/inicio"><div class="wave"><i></i><i></i><i></i><i></i><i></i></div><b>Voz Propia</b></a>
+    <nav aria-label="Navegación principal">
+      <a href="#/pro/inicio" data-nav="inicio">Inicio</a>
+      <a href="#/pro/pacientes" data-nav="pac">Mis Pacientes</a>
+      <a href="#/perfil" data-nav="perfil">Perfil</a>
+      <a class="avatar-btn" href="#/perfil" title="Perfil" aria-label="Perfil" style="min-width:48px;padding:0"><svg class="i" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+    </nav>
+    <button type="button" class="hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><span class="lineas"><span></span><span></span><span></span></span></button>
+  </div>
+  <div class="menu-fondo" hidden></div>
+  <aside class="menu-movil" id="menu-movil" aria-label="Menú principal" hidden>
+    <nav aria-label="Menú móvil">
+      <a href="#/pro/inicio" data-nav="inicio">Inicio</a>
+      <a href="#/pro/pacientes" data-nav="pac">Mis Pacientes</a>
+      <a href="#/perfil" data-nav="perfil">Perfil</a>
+    </nav>
+  </aside>
+</header>
+<main id="contenido" class="wrap" tabindex="-1"></main>
+<noscript><div class="sin-js"><h1>Se necesita JavaScript</h1><p>Esta sección se dibuja con JavaScript. Actívalo en tu navegador para continuar.</p></div></noscript>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <img class="footer-logo" src="iconos/favicon.svg" alt="" width="48" height="48">
+      <p><strong>Voz Propia</strong><br>Tu voz, a tu manera</p>
+    </div>
+    <nav class="footer-links" aria-label="Enlaces del sitio">
+      <a href="index.html#como">Cómo funciona</a>
+      <a href="acceso.html">Crear cuenta</a>
+      <a href="acceso.html#terminos">Términos y privacidad</a>
+    </nav>
+    <p class="footer-copy">© 2026 Rimay Labs</p>
+  </div>
+</footer>
+<div id="toast"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span></span></div>
+<div id="idx">
+  <button type="button"><svg class="i" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>Pantallas</button>
+  <div class="panel hidden">
+    <h5>PÚBLICO</h5>
+    <a href="index.html"><em>US01</em>Página principal</a>
+    <a href="acceso.html"><em>US02</em>Registro de cuenta</a>
+    <a href="acceso.html#terminos"><em>US03</em>Términos y privacidad</a>
+    <h5>ENFERMERO / TERAPEUTA</h5>
+    <a href="profesional.html#/pro/inicio"><em>—</em>Inicio (bienvenida)</a>
+    <a href="profesional.html#/pro/pacientes"><em>US18</em>Mis Pacientes</a>
+    <a href="profesional.html#/pro/nuevo"><em>US04</em>Registro de paciente</a>
+    <h5>CUIDADOR</h5>
+    <a href="cuidador.html#/cui/companero"><em>US05</em>Mi compañero</a>
+    <a href="cuidador.html#/cui/datos"><em>US20</em>Datos personales</a>
+    <a href="cuidador.html#/cui/vocabulario"><em>US14</em>Vocabulario</a>
+    <a href="cuidador.html#/cui/seguimiento"><em>US12</em>Observaciones (lectura)</a>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+<script src="js/core.js"></script>
+</body>
+</html>

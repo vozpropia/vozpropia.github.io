@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acceso · Voz Propia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/pie.css">
+  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="pub">
+  <div class="wrap">
+    <a class="logo" href="index.html"><div class="wave"><i></i><i></i><i></i><i></i><i></i></div><div><b>Voz Propia</b><small>Tu voz, a tu manera</small></div></a>
+    <nav></nav>
+    <div class="acts"><button type="button" class="btn btn-out" data-act="login">Iniciar sesión</button><a class="btn btn-blue" href="acceso.html">Registrarse</a></div>
+    <button type="button" class="hamburguesa" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><span class="lineas"><span></span><span></span><span></span></span></button>
+  </div>
+  <div class="menu-fondo" hidden></div>
+  <aside class="menu-movil" id="menu-movil" aria-label="Menú principal" hidden>
+    <button type="button" class="btn btn-ghost" data-act="login">Iniciar sesión</button>
+    <a class="btn btn-blue" href="acceso.html">Registrarse</a>
+  </aside>
+</header>
+<main id="contenido">
+  <div class="card terms" id="terminos">
+    <div class="prog"><i class="on"></i><i class="on"></i></div>
+    <div class="step-l" style="font-size:12px;margin-bottom:0">PASO 2 DE 2</div>
+    <h1>Términos y privacidad</h1>
+    <p class="legal">Al registrarte, aceptas las condiciones de uso de Voz Propia y el tratamiento de tus datos. Usaremos tu información para gestionar tu cuenta y ofrecerte una experiencia segura y accesible. No compartiremos tus datos sin tu autorización, salvo cuando exista una obligación legal. Puedes consultar, corregir o eliminar tus datos y retirar tu consentimiento cuando lo desees.</p>
+    <hr style="border:0;border-top:1px solid var(--g200);margin:28px 0 24px">
+    <label class="chk"><input type="checkbox" id="acc"><span>Acepto los <a href="docs/terminos-y-condiciones.pdf" target="_blank" rel="noopener noreferrer">Términos de Servicio</a> y la <a href="docs/politica-de-privacidad.pdf" target="_blank" rel="noopener noreferrer">Política de Privacidad de Datos</a></span></label>
+    <button type="button" class="btn btn-blue" id="done" disabled style="width:100%;margin-top:38px">Completar Registro</button>
+    <div class="note" id="accNote" style="margin-top:24px"><svg class="i" viewBox="0 0 24 24" style="width:18px;height:18px"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>Acepta los términos para continuar</div>
+    <a href="#registro" class="muted" style="display:inline-flex;gap:8px;align-items:center;margin-top:20px;font-size:14px"><svg class="i" viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Volver al paso anterior</a>
+  </div>
+
+  <form class="card reg" id="registro" novalidate>
+    <div class="prog"><i class="on"></i><i></i></div>
+    <div class="step-l">PASO 1 DE 2</div>
+    <h1>Crea tu cuenta</h1>
+    <p class="desc">Completa tus datos y elige tu rol para empezar a comunicarte con Voz Propia.</p>
+    <label class="l" for="rn">Nombre</label>
+    <div class="inp" id="wn"><input id="rn" placeholder="Tu nombre completo" autocomplete="name" required></div>
+    <div class="errmsg hidden" id="en"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>Escribe tu nombre completo</div>
+    <label class="l" for="re">Correo</label>
+    <div class="inp" id="we"><input id="re" type="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" required><span class="end hidden"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></span></div>
+    <div class="errmsg hidden" id="ee"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>Revisa tu correo e inténtalo nuevamente</div>
+    <label class="l" for="rp">Contraseña</label>
+    <div class="inp" id="wp">
+      <input id="rp" type="password" placeholder="Crea una contraseña" autocomplete="new-password" required>
+      <button type="button" class="end" id="tgp" aria-label="Mostrar contraseña">
+        <svg class="i ic-eye" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+        <svg class="i ic-eye-off hidden" viewBox="0 0 24 24"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.53 13.53 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg>
+      </button>
+    </div>
+    <div class="errmsg hidden" id="ep"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>Usa al menos 6 caracteres</div>
+    <label class="l" id="rol-l">Rol</label>
+    <div class="roles" role="group" aria-labelledby="rol-l">
+      <button type="button" class="role on" data-role="pro" style="width:270px">Enfermero / Terapeuta <svg class="i i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></button>
+      <button type="button" class="role" data-role="cui" style="flex:1">Cuidador <svg class="i i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></button>
+    </div>
+    <hr>
+    <div style="display:flex;justify-content:flex-end"><button class="btn btn-blue r12" style="width:168px">Continuar <svg class="i" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button></div>
+  </form>
+</main>
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <img class="footer-logo" src="iconos/favicon.svg" alt="" width="48" height="48">
+      <p><strong>Voz Propia</strong><br>Tu voz, a tu manera</p>
+    </div>
+    <nav class="footer-links" aria-label="Enlaces del sitio">
+      <a href="index.html#como">Cómo funciona</a>
+      <a href="acceso.html">Crear cuenta</a>
+      <a href="acceso.html#terminos">Términos y privacidad</a>
+    </nav>
+    <p class="footer-copy">© 2026 Rimay Labs</p>
+  </div>
+</footer>
+<div id="toast"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span></span></div>
+
+<div class="modal-bg hidden" id="loginModal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+  <form class="card modal" novalidate>
+    <h2 class="brand-font" id="loginTitle" style="font-size:30px">Iniciar sesión</h2>
+    <p class="sub" style="margin:8px 0 8px">Ingresa con tu correo y contraseña.</p>
+    <div>
+      <label class="l" for="le" style="display:block;font-weight:600;font-size:14px;margin:18px 0 8px">Correo</label>
+      <div class="inp"><input id="le" type="email" placeholder="tucorreo@ejemplo.com" required></div>
+      <label class="l" for="lp" style="display:block;font-weight:600;font-size:14px;margin:18px 0 8px">Contraseña</label>
+      <div class="inp"><input id="lp" type="password" placeholder="Tu contraseña" required></div>
+      <label class="l" style="display:block;font-weight:600;font-size:14px;margin:18px 0 8px">Entrar como</label>
+      <div class="roles">
+        <button type="button" class="role on" data-r="pro" style="flex:1.4">Enfermero / Terapeuta</button>
+        <button type="button" class="role" data-r="cui" style="flex:1">Cuidador</button>
+      </div>
+    </div>
+    <p class="errmsg hidden" id="lerr"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>Revisa tu correo y contraseña</p>
+    <div style="display:flex;gap:12px;justify-content:flex-end;margin-top:28px">
+      <button type="button" class="btn btn-ghost" data-x>Cancelar</button>
+      <button class="btn btn-blue">Entrar</button>
+    </div>
+  </form>
+</div>
+
+<div id="idx">
+  <button type="button"><svg class="i" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>Pantallas</button>
+  <div class="panel hidden">
+    <h5>PÚBLICO</h5>
+    <a href="index.html"><em>US01</em>Página principal</a>
+    <a href="acceso.html"><em>US02</em>Registro de cuenta</a>
+    <a href="acceso.html#terminos"><em>US03</em>Términos y privacidad</a>
+    <h5>ENFERMERO / TERAPEUTA</h5>
+    <a href="profesional.html#/pro/inicio"><em>—</em>Inicio (bienvenida)</a>
+    <a href="profesional.html#/pro/pacientes"><em>US18</em>Mis Pacientes</a>
+    <a href="profesional.html#/pro/nuevo"><em>US04</em>Registro de paciente</a>
+    <h5>CUIDADOR</h5>
+    <a href="cuidador.html#/cui/companero"><em>US05</em>Mi compañero</a>
+    <a href="cuidador.html#/cui/datos"><em>US20</em>Datos personales</a>
+    <a href="cuidador.html#/cui/vocabulario"><em>US14</em>Vocabulario</a>
+    <a href="cuidador.html#/cui/seguimiento"><em>US12</em>Observaciones (lectura)</a>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
